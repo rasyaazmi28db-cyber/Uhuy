@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<style>
+
+body{
+    background:black;
+    color:white;
+    text-align:center;
+}
+
+.halaman{
+    display:none;
+    animation: muncul 1s;
+}
+
+@keyframes muncul{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+button{
+    padding:10px 20px;
+    margin:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div id="home">
+
+<h1>Halo Uwong, apa yang akan kamu pilih?</h1>
+
+<button onclick="bukaKesoku()">
+kiri
+</button>
+
+<button onclick="bukaSayang()">
+kanan
+</button>
+
+</div>
+
+
+<div id="kesoku" class="halaman">
+
+<h1>AKU KESOKU BAND</h1>
+
+<button onclick="kembali()">
+Kembali
+</button>
+
+</div>
+
+
+<div id="sayang" class="halaman">
+
+<h1>koe koyo asu</h1>
+
+<button onclick="kembali()">
+Kembali
+</button>
+
+</div>
+
+
+<script>
+
+function bukaKesoku(){
+
+document.getElementById("home").style.display="none";
+
+document.getElementById("kesoku").style.display="block";
+
+}
+
+function bukaSayang(){
+
+document.getElementById("home").style.display="none";
+
+document.getElementById("sayang").style.display="block";
+
+}
+
+function kembali(){
+
+document.getElementById("kesoku").style.display="none";
+
+document.getElementById("sayang").style.display="none";
+
+document.getElementById("home").style.display="block";
+
+}
+
+</script>
+
+</body>
+</html>
